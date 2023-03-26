@@ -1,5 +1,5 @@
 
-# Table of contents
+# Table of contents (Classes)
 
 1. [Global](#Global)
 2. [CBaseAnimGraph](#CBaseAnimGraph)
